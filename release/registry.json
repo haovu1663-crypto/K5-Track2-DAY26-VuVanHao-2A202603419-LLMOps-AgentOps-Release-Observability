@@ -18,6 +18,15 @@
       "commit_message": "v2: thêm luật P1/P2/P3, điều kiện escalate, định nghĩa category và ví dụ để sửa priority/escalate",
       "created_at": "2026-12-12T07:55:34+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:fe371e3d0032b43d",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Câu trả lời tự nhiên, bớt máy móc cho đội CSKH",
+      "created_at": "2026-12-12T08:07:19+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T07:55:40+00:00",
       "reason": "promoted (rel-a3aa872353)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T08:07:31+00:00",
+      "reason": "override-promoted (rel-3b3de99c99)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T08:07:37+00:00",
+      "reason": "rollback: v3-hotfix gây regression do temperature 1.0: score 96.7% xuống 83.3% (INC-3419)"
     }
   ]
 }
